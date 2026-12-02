@@ -13,20 +13,8 @@
 
 ## Overview
 
-V3NOM is a lightweight Android Studio project demonstrating a modular command-based architecture for Android applications. It is intended for Android development practice, background service implementation, and Telegram Bot integration in authorized environments.
-
-## Features
-
-- 📱 Device Status
-- 📍 Location
-- 🎙️ microphone 
-- 📷 Camera front/back
-- 👥 Contacts
-- 💬 SMS
-- 📂 File Manager
-- 🔄 Foreground Service
-- 🚀 Auto Start
-- ⚡ Background Service
+V3NOM is a lightweight Android Studio project demonstrating a modular command-based architecture for Android applications. It is intended for Android development practice, background service implementation, and Telegram Bot integration in
+- 
 
 ## Requirements
 
